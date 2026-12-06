@@ -10,6 +10,9 @@ updates:
       github-actions:
         patterns:
           - "*"
+        update-types:
+          - minor
+          - patch
 
   - package-ecosystem: npm
     directory: /
@@ -22,3 +25,6 @@ updates:
       npm:
         patterns:
           - "*"
+        update-types:
+          - minor
+          - patch
