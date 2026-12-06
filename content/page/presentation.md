@@ -14,6 +14,6 @@ Aujourd’hui, je vis dans le Morbihan, entre la forêt de Brocéliande et Vanne
 Si ma nouvelle vie m’amène à passer plus de temps en Crocs™ (ne me jugez pas) que dans le métro, je suis toujours ravie de quitter mes chaussons en plastique ou en moumoute pour rejoindre mon espace de coworking préféré, ou pour venir vous rencontrer.
 
 Une question ? Une mission ? Une envie de bavarder en face à face ou en visio ?  
-Contactez-moi au [06 32 33 76 39](tel:+336632337639) ou sur [laurannehery@gmail.com](mailto:laurannehery@gmail.com) !  
+Contactez-moi au [06 32 33 76 39](tel:+33632337639) ou sur [laurannehery@gmail.com](mailto:laurannehery@gmail.com) !  
 À bientôt,<br><br>
 Lauranne
