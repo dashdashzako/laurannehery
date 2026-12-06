@@ -11,10 +11,17 @@ official image (`ghcr.io/gohugoio/hugo`), whose version is set in the
 ```sh
 make dev    # serve the site with live reload on http://localhost:1313/
 make build  # build the site into public/
+make lint   # check the stylesheet with Stylelint
 ```
 
-To use a local [Hugo](https://gohugo.io/) install instead of Docker:
-`make build HUGO=hugo`.
+The whole stylesheet lives in `themes/laurannehery/assets/css/style.css`:
+plain CSS, no preprocessor. It targets
+[Baseline widely available](https://web.dev/baseline) browsers, so native CSS
+nesting is fine. [Stylelint](https://stylelint.io/) checks it against
+`stylelint-config-standard`, locally with `make lint` and in CI on every push.
+
+To use a local [Hugo](https://gohugo.io/) or Node install instead of Docker:
+`make build HUGO=hugo`, `make lint NPM=npm`.
 
 When bumping Hugo, update `HUGO_VERSION` in the `Makefile` and `hugo-version`
 in `.github/workflows/gh-pages.yml`.
