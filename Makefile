@@ -9,7 +9,7 @@ HUGO ?= $(DOCKER_RUN) $(HUGO_IMAGE)
 NODE_IMAGE := node:24-alpine
 NPM ?= $(DOCKER_RUN) -w /project -e HOME=/tmp $(NODE_IMAGE) npm
 
-.PHONY: build dev lint
+.PHONY: build dev lint hooks
 
 build:
 	$(HUGO) build
@@ -20,3 +20,9 @@ dev:
 lint:
 	$(NPM) ci
 	$(NPM) run lint:css
+
+# Install the git hooks (commitlint on commit-msg). The hook uses a local Node
+# install when there is one, otherwise the Node Docker image.
+hooks:
+	$(NPM) ci
+	git config core.hooksPath .husky

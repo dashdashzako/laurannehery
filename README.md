@@ -12,7 +12,15 @@ official image (`ghcr.io/gohugoio/hugo`), whose version is set in the
 make dev    # serve the site with live reload on http://localhost:1313/
 make build  # build the site into public/
 make lint   # check the stylesheet with Stylelint
+make hooks  # install the git hook that checks commit messages
 ```
+
+Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/)
+(`feat: …`, `fix: …`, `perf(images): …`), checked by
+[commitlint](https://commitlint.js.org/) with `@commitlint/config-conventional`:
+in a `commit-msg` hook ([Husky](https://typicode.github.io/husky/)) after
+`make hooks`, and in CI on every pull request. The hook runs through Docker
+when Node is not installed.
 
 The whole stylesheet lives in `themes/laurannehery/assets/css/style.css`:
 plain CSS, no preprocessor. It targets
