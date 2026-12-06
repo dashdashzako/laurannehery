@@ -26,8 +26,9 @@ jobs:
       - name: Lint CSS
         run: make lint NPM=npm
 
+      # Dependabot's commit bodies (release notes) break the line length rules.
       - name: Lint commit messages
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && github.event.pull_request.user.login != 'dependabot[bot]'
         run: >-
           npx commitlint --verbose
           --from ${{ github.event.pull_request.base.sha }}
