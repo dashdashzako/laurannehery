@@ -1,0 +1,14 @@
+#!/usr/bin/env sh
+# Check the commit message against Conventional Commits (see .commitlintrc.json).
+# Uses the local Node install when there is one, otherwise the Node Docker image.
+
+NODE_IMAGE=node:24-alpine
+
+if command -v npx >/dev/null 2>&1; then
+  npx --no -- commitlint --edit "$1"
+elif command -v docker >/dev/null 2>&1; then
+  docker run --rm -v "$PWD":/project -w /project -u "$(id -u):$(id -g)" \
+    "$NODE_IMAGE" npx --no -- commitlint --edit "$1"
+else
+  echo "commit-msg: neither Node nor Docker found, skipping commitlint" >&2
+fi
