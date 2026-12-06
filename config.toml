@@ -1,4 +1,4 @@
-languageCode = "fr"
+locale = "fr"
 theme = "laurannehery"
 title = "Lauranne Héry – Portfolio"
 baseurl = "https://www.laurannehery.fr/"
@@ -8,6 +8,11 @@ removePathAccents = true
 
 [markup.goldmark.renderer]
 unsafe = true
+
+# Keep Goldmark's own link rendering: Hugo's embedded link hook (enabled by default in recent
+# Hugo versions) escapes "tel:" links to "#ZgotmplZ".
+[markup.goldmark.renderHooks.link]
+useEmbedded = "never"
 
 [params]
 description = "Portfolio de Lauranne Héry, conceptrice-rédactrice indépendante"
