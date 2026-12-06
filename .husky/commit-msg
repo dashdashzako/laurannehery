@@ -2,7 +2,7 @@
 # Check the commit message against Conventional Commits (see .commitlintrc.json).
 # Uses the local Node install when there is one, otherwise the Node Docker image.
 
-NODE_IMAGE=node:24-alpine
+NODE_IMAGE=node:26-alpine
 
 if command -v npx >/dev/null 2>&1; then
   npx --no -- commitlint --edit "$1"

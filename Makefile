@@ -6,7 +6,7 @@ DOCKER_RUN := docker run --rm -v "$(CURDIR)":/project -u $(shell id -u):$(shell 
 HUGO ?= $(DOCKER_RUN) $(HUGO_IMAGE)
 
 # Node also runs in Docker by default; use `make lint NPM=npm` for a local install.
-NODE_IMAGE := node:24-alpine
+NODE_IMAGE := node:26-alpine
 NPM ?= $(DOCKER_RUN) -w /project -e HOME=/tmp $(NODE_IMAGE) npm
 
 .PHONY: build dev lint hooks
