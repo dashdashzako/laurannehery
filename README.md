@@ -20,6 +20,11 @@ plain CSS, no preprocessor. It targets
 nesting is fine. [Stylelint](https://stylelint.io/) checks it against
 `stylelint-config-standard`, locally with `make lint` and in CI on every push.
 
+Fonts (Roboto and Merriweather, latin subset, from
+[Fontsource](https://fontsource.org/)) are self-hosted in
+`themes/laurannehery/static/fonts/` under the SIL Open Font License. Only the
+styles the site uses are included.
+
 To use a local [Hugo](https://gohugo.io/) or Node install instead of Docker:
 `make build HUGO=hugo`, `make lint NPM=npm`.
 
